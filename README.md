@@ -8,6 +8,7 @@ Each game is a cage, and each angry moment is a cat:
 - **Posture:** lying down if I died when angry.
 - **Collar and icon:** who I blamed and why.
 - **Position and number:** the round it happened.
+
 More information available on the presented key.
 
 Click a game to expand it, and see all the cats. Click a cat to hear it meow, or press **Play game** to hear them in sequence. Angrier cats get a lower-pitches meow.
